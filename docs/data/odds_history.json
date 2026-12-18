@@ -818,7 +818,7 @@
    },
    "ATL": {
     "playoffs": 0.0016,
-    "proj_wins": 4.41,
+    "proj_wins": 4.38,
     "super_bowl": 0.0
    },
    "BAL": {
@@ -832,7 +832,7 @@
     "super_bowl": 0.2068
    },
    "CAR": {
-    "playoffs": 0.8754,
+    "playoffs": 0.8714,
     "proj_wins": 8.93,
     "super_bowl": 0.0067
    },
@@ -957,8 +957,8 @@
     "super_bowl": 0.2795
    },
    "TB": {
-    "playoffs": 0.1226,
-    "proj_wins": 7.24,
+    "playoffs": 0.1266,
+    "proj_wins": 7.27,
     "super_bowl": 0.0007
    },
    "TEN": {
