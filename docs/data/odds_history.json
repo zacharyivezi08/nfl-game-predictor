@@ -817,84 +817,84 @@
     "super_bowl": 0.0
    },
    "ATL": {
-    "playoffs": 0.0011,
-    "proj_wins": 4.4,
+    "playoffs": 0.0013,
+    "proj_wins": 4.41,
     "super_bowl": 0.0
    },
    "BAL": {
     "playoffs": 0.0002,
-    "proj_wins": 5.52,
+    "proj_wins": 5.47,
     "super_bowl": 0.0
    },
    "BUF": {
     "playoffs": 1.0,
     "proj_wins": 13.88,
-    "super_bowl": 0.2028
+    "super_bowl": 0.2031
    },
    "CAR": {
-    "playoffs": 0.8741,
-    "proj_wins": 8.94,
-    "super_bowl": 0.0083
+    "playoffs": 0.8689,
+    "proj_wins": 8.9,
+    "super_bowl": 0.008
    },
    "CHI": {
     "playoffs": 0.998,
     "proj_wins": 13.2,
-    "super_bowl": 0.094
+    "super_bowl": 0.0936
    },
    "CIN": {
-    "playoffs": 0.9882,
-    "proj_wins": 11.74,
-    "super_bowl": 0.0548
+    "playoffs": 0.9888,
+    "proj_wins": 11.78,
+    "super_bowl": 0.0554
    },
    "CLE": {
-    "playoffs": 0.762,
-    "proj_wins": 9.95,
-    "super_bowl": 0.0056
+    "playoffs": 0.7657,
+    "proj_wins": 9.97,
+    "super_bowl": 0.0055
    },
    "DAL": {
-    "playoffs": 0.0447,
-    "proj_wins": 6.87,
-    "super_bowl": 0.0009
+    "playoffs": 0.0487,
+    "proj_wins": 6.9,
+    "super_bowl": 0.001
    },
    "DEN": {
-    "playoffs": 0.9984,
+    "playoffs": 0.9983,
     "proj_wins": 12.64,
-    "super_bowl": 0.0768
+    "super_bowl": 0.0756
    },
    "DET": {
-    "playoffs": 0.9847,
-    "proj_wins": 12.3,
-    "super_bowl": 0.07
+    "playoffs": 0.984,
+    "proj_wins": 12.26,
+    "super_bowl": 0.0694
    },
    "GB": {
-    "playoffs": 0.1049,
-    "proj_wins": 9.14,
-    "super_bowl": 0.002
+    "playoffs": 0.105,
+    "proj_wins": 9.13,
+    "super_bowl": 0.0021
    },
    "HOU": {
-    "playoffs": 0.0194,
-    "proj_wins": 7.25,
-    "super_bowl": 0.0006
+    "playoffs": 0.017,
+    "proj_wins": 7.21,
+    "super_bowl": 0.0005
    },
    "IND": {
     "playoffs": 0.0003,
-    "proj_wins": 5.55,
+    "proj_wins": 5.53,
     "super_bowl": 0.0
    },
    "JAX": {
-    "playoffs": 0.9992,
-    "proj_wins": 11.63,
-    "super_bowl": 0.0673
+    "playoffs": 0.9993,
+    "proj_wins": 11.67,
+    "super_bowl": 0.0686
    },
    "KC": {
-    "playoffs": 0.9804,
+    "playoffs": 0.9803,
     "proj_wins": 11.67,
-    "super_bowl": 0.039
+    "super_bowl": 0.0384
    },
    "LA": {
-    "playoffs": 0.1757,
-    "proj_wins": 9.08,
-    "super_bowl": 0.0049
+    "playoffs": 0.1724,
+    "proj_wins": 9.06,
+    "super_bowl": 0.0051
    },
    "LAC": {
     "playoffs": 0.0,
@@ -902,8 +902,8 @@
     "super_bowl": 0.0
    },
    "LV": {
-    "playoffs": 0.0031,
-    "proj_wins": 6.35,
+    "playoffs": 0.003,
+    "proj_wins": 6.36,
     "super_bowl": 0.0
    },
    "MIA": {
@@ -912,28 +912,28 @@
     "super_bowl": 0.0
    },
    "MIN": {
-    "playoffs": 0.9912,
-    "proj_wins": 12.44,
-    "super_bowl": 0.0424
+    "playoffs": 0.9921,
+    "proj_wins": 12.48,
+    "super_bowl": 0.043
    },
    "NE": {
-    "playoffs": 0.3767,
+    "playoffs": 0.3675,
     "proj_wins": 9.1,
-    "super_bowl": 0.0024
+    "super_bowl": 0.0023
    },
    "NO": {
-    "playoffs": 0.0012,
+    "playoffs": 0.0013,
     "proj_wins": 4.81,
     "super_bowl": 0.0
    },
    "NYG": {
-    "playoffs": 0.7202,
-    "proj_wins": 9.18,
+    "playoffs": 0.7136,
+    "proj_wins": 9.16,
     "super_bowl": 0.004
    },
    "NYJ": {
     "playoffs": 0.0001,
-    "proj_wins": 5.34,
+    "proj_wins": 5.35,
     "super_bowl": 0.0
    },
    "PHI": {
@@ -942,34 +942,34 @@
     "super_bowl": 0.0
    },
    "PIT": {
-    "playoffs": 0.872,
-    "proj_wins": 10.42,
-    "super_bowl": 0.0057
+    "playoffs": 0.8795,
+    "proj_wins": 10.46,
+    "super_bowl": 0.0062
    },
    "SEA": {
-    "playoffs": 0.7397,
+    "playoffs": 0.7427,
     "proj_wins": 10.62,
-    "super_bowl": 0.0393
+    "super_bowl": 0.0394
    },
    "SF": {
     "playoffs": 1.0,
     "proj_wins": 15.35,
-    "super_bowl": 0.2774
+    "super_bowl": 0.2769
    },
    "TB": {
-    "playoffs": 0.1252,
+    "playoffs": 0.1301,
     "proj_wins": 7.28,
     "super_bowl": 0.0007
    },
    "TEN": {
     "playoffs": 0.0,
-    "proj_wins": 3.41,
+    "proj_wins": 3.42,
     "super_bowl": 0.0
    },
    "WAS": {
-    "playoffs": 0.239,
+    "playoffs": 0.2416,
     "proj_wins": 8.26,
-    "super_bowl": 0.0011
+    "super_bowl": 0.0012
    }
   },
   "3": {
